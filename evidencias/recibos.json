@@ -1,0 +1,163 @@
+[
+  {
+    "etapa": "registro V1 primera",
+    "hash": "0x6a53bdd0428d1815b47d14451a6d10ee52909544f12dfdf1fac398b70bf16956",
+    "bloque": 4,
+    "status": 1,
+    "gasUsado": "105537",
+    "logs": [
+      {
+        "address": "0x059756708Fcc06f279813b2c40546cBeb86D2E76",
+        "topics": [
+          "0x036b42132f5977a2fb4e043f83dcbca80a96c266c620b5d81159588c6689937a",
+          "0xb429b29236a351ceb5ecb86a494bb786a831a844c2ca90919b267f9b644d921e",
+          "0x0000000000000000000000007e3057d9a2a3130f00d503b96ac7054052190897"
+        ],
+        "data": "0x000000000000000000000000000000000000000000000000000000000000025800000000000000000000000000000000000000000000000000000000000002580000000000000000000000000000000000000000000000000000000000005102"
+      }
+    ]
+  },
+  {
+    "etapa": "registro V1 segunda",
+    "hash": "0x85ace3290a9beb631e07ed91fb292e73c36d2c38b8f8fdfb9a5723e73bb85253",
+    "bloque": 5,
+    "status": 1,
+    "gasUsado": "71337",
+    "logs": [
+      {
+        "address": "0x059756708Fcc06f279813b2c40546cBeb86D2E76",
+        "topics": [
+          "0x036b42132f5977a2fb4e043f83dcbca80a96c266c620b5d81159588c6689937a",
+          "0x82e3768a8f931d446b971cfb8d14e28c8f6504740ded022c88ebd0fbcfbb8639",
+          "0x0000000000000000000000007e3057d9a2a3130f00d503b96ac7054052190897"
+        ],
+        "data": "0x00000000000000000000000000000000000000000000000000000000000002bc00000000000000000000000000000000000000000000000000000000000005140000000000000000000000000000000000000000000000000000000000005102"
+      }
+    ]
+  },
+  {
+    "etapa": "rechazo del exceso diario",
+    "hash": "0xb13dcde83073e585efc4d9bc2bf1e8596af3ee27b170343e81768eed5ba60d7f",
+    "bloque": 6,
+    "status": 0,
+    "gasUsado": "40422",
+    "logs": []
+  },
+  {
+    "etapa": "pausa",
+    "hash": "0xb94fc44935a9bf7574aa1ecc279b8f89bc7d76a5dfa424c4c20e7ea7c22ff41f",
+    "bloque": 7,
+    "status": 1,
+    "gasUsado": "51986",
+    "logs": [
+      {
+        "address": "0x059756708Fcc06f279813b2c40546cBeb86D2E76",
+        "topics": [
+          "0x62e78cea01bee320cd4e420270b5ea74000d11b0c9f74754ebdbfc544b05a258"
+        ],
+        "data": "0x000000000000000000000000f9e430743bca6543ce390be296e2b5877237df10"
+      }
+    ]
+  },
+  {
+    "etapa": "upgrade V2",
+    "hash": "0x012ca15401fc9f75543539517e778a506a890c88cde2ef917355bbeed8ae2daa",
+    "bloque": 8,
+    "status": 1,
+    "gasUsado": "40013",
+    "logs": [
+      {
+        "address": "0x059756708Fcc06f279813b2c40546cBeb86D2E76",
+        "topics": [
+          "0xbc7cd75a20ee27fd9adebab32041f755214dbc6bffa90cc0225b39da2e5c2d3b",
+          "0x000000000000000000000000f29bab8dfaab01db992d19addb36d403e8d3a326"
+        ],
+        "data": "0x"
+      }
+    ]
+  },
+  {
+    "etapa": "configuración V2",
+    "hash": "0x1fccc0319ea8eea0a664c899742879e1c67243a924caa192a066df2e65469fc0",
+    "bloque": 9,
+    "status": 1,
+    "gasUsado": "61915",
+    "logs": [
+      {
+        "address": "0x059756708Fcc06f279813b2c40546cBeb86D2E76",
+        "topics": [
+          "0xc7f505b2f371ae2175ee4913f4499e1f2633a7b5936321eed1cdaeb6115181d2"
+        ],
+        "data": "0x0000000000000000000000000000000000000000000000000000000000000002"
+      }
+    ]
+  },
+  {
+    "etapa": "reanudar",
+    "hash": "0xce23906685063ae59419936f2fd93f845a4ff087ff0eb0882f273f8c2a71fca9",
+    "bloque": 10,
+    "status": 1,
+    "gasUsado": "30175",
+    "logs": [
+      {
+        "address": "0x059756708Fcc06f279813b2c40546cBeb86D2E76",
+        "topics": [
+          "0x5db9ee0a495bf2e6ff9c91a7834c1ba4fdd244a5e8aa4e537bd38aeae4b073aa"
+        ],
+        "data": "0x000000000000000000000000f9e430743bca6543ce390be296e2b5877237df10"
+      }
+    ]
+  },
+  {
+    "etapa": "rechazo del exceso global",
+    "hash": "0x635b8955fa936b89485c9b54ef32c82b019496a44222db7b50a042959ccc3500",
+    "bloque": 12,
+    "status": 0,
+    "gasUsado": "44877",
+    "logs": []
+  },
+  {
+    "etapa": "registro legítimo V2",
+    "hash": "0xe214e7528e36495b64a56cf4aedf619151c72feb9d8452c3272d2972b3a1ed08",
+    "bloque": 13,
+    "status": 1,
+    "gasUsado": "90891",
+    "logs": [
+      {
+        "address": "0x059756708Fcc06f279813b2c40546cBeb86D2E76",
+        "topics": [
+          "0x036b42132f5977a2fb4e043f83dcbca80a96c266c620b5d81159588c6689937a",
+          "0xfa369c103a0dc6c78261b1c1c79982bc82808520f7cb6dbc7bb84ea96965efaf",
+          "0x0000000000000000000000007e3057d9a2a3130f00d503b96ac7054052190897"
+        ],
+        "data": "0x0000000000000000000000000000000000000000000000000000000000000258000000000000000000000000000000000000000000000000000000000000076c0000000000000000000000000000000000000000000000000000000000005103"
+      }
+    ]
+  },
+  {
+    "etapa": "frontera global exacta",
+    "hash": "0x9b0ed39bf72abb31fd6e07d22c5aeaf0a17b6542161ea2f19ec0063a2df01454",
+    "bloque": 14,
+    "status": 1,
+    "gasUsado": "73779",
+    "logs": [
+      {
+        "address": "0x059756708Fcc06f279813b2c40546cBeb86D2E76",
+        "topics": [
+          "0x036b42132f5977a2fb4e043f83dcbca80a96c266c620b5d81159588c6689937a",
+          "0x9ae42bbbc635465c6c55e6955ad265d6fbac13d620b611e589c5678d8d96eaa1",
+          "0x0000000000000000000000007e3057d9a2a3130f00d503b96ac7054052190897"
+        ],
+        "data": "0x000000000000000000000000000000000000000000000000000000000000006400000000000000000000000000000000000000000000000000000000000007d00000000000000000000000000000000000000000000000000000000000005103"
+      }
+    ]
+  },
+  {
+    "etapa": "rechazo después de frontera",
+    "hash": "0xf48ab80f0b70aa9cec175be583d92c6fff9cc196cc8264367841165a861435a7",
+    "bloque": 15,
+    "status": 0,
+    "gasUsado": "44865",
+    "logs": []
+  }
+]

@@ -55,8 +55,18 @@ contract RegistroV1 is Initializable, AccessControlUpgradeable,
     function registrar(bytes32 referencia, uint256 cantidad)
         external onlyRole(OPERADOR) whenNotPaused
     {
-        // TAREA 5: la EVM revierte todas las escrituras si una regla falla.
-        revert Pendiente("TAREA 5 registrar");
+        // TAREA 5: todas las reglas se evalúan antes de escribir; si una falla,
+        // la EVM revierte escrituras y logs de la operación.
+        ReglasOperativas.validarOperacion(referencia, cantidad, limitePorOperacion);
+        if (referencias[referencia]) revert ReferenciaRepetida();
+        uint256 dia = block.timestamp / 1 days;
+        if (procesadoPorDia[dia] + cantidad > limiteDiario) revert LimiteDiarioExcedido();
+        _comprobarLimiteExtra(cantidad);
+
+        referencias[referencia] = true;
+        totalProcesado += cantidad;
+        procesadoPorDia[dia] += cantidad;
+        emit OperacionRegistrada(referencia, msg.sender, cantidad, totalProcesado, dia);
     }
 
     function pausar() external onlyRole(SEGURIDAD) { _pause(); }
@@ -65,7 +75,8 @@ contract RegistroV1 is Initializable, AccessControlUpgradeable,
     function _comprobarLimiteExtra(uint256) internal view virtual {}
 
     function _authorizeUpgrade(address) internal override {
-        // TAREA 6: actualizar requiere una identidad diferente del operador.
-        revert Pendiente("TAREA 6 authorizeUpgrade");
+        // TAREA 6: primero el rol (rechazo previsto para cuentas externas) y luego la pausa.
+        _checkRole(ACTUALIZADOR);
+        _requirePaused();
     }
 }

@@ -152,3 +152,17 @@ git commit -m "Descripción de los cambios realizados"
 Para publicar los cambios en GitHub, necesitarás permisos de escritura en el repositorio original o trabajar desde un *fork* de tu propia cuenta.
 
 **Nota:** Clonar el repositorio no modifica el proyecto original. Los cambios realizados localmente solo se publican en GitHub cuando se ejecuta un `git push` con los permisos correspondientes.
+## Entrega de la semana 2 (estado)
+
+Las siete tareas están completadas. Reproducción con Node.js 24:
+
+```
+npm ci --ignore-scripts
+node scripts/diagnostico.mjs
+node --test test/base.test.mjs      # 8 pruebas base
+node scripts/compilar.mjs
+node scripts/ejecutar.mjs           # 40/40 comprobaciones; genera salidas/
+node --test test/*.test.mjs         # 48 pruebas
+```
+
+Las evidencias entregadas están en `evidencias/` (copia de `salidas/` de una misma ejecución). Informe: `docs/INFORME.md`; matriz: `docs/MATRIZ.md`; cambios: `CAMBIOS.md`.
